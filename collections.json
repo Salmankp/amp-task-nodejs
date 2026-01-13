@@ -1,0 +1,81 @@
+{
+  "collections": [
+    {
+      "id": 1,
+      "name": "Collection One",
+      "stories": [
+        { "id": 1, "title": "Story 1", "url": "https://media-live.oono.ai/uploads/videos/1764577809037_SowhatsyourexcusenowPlanningtostartyourownpodcastWithtopofthelineequipmentsstartingfromjust450perhourContactustodayandbookyourslot......dubaipodcast.mp4_chunk_2.mp4" },
+        { "id": 2, "title": "Story 2", "url": "https://media-live.oono.ai/uploads/assets/videos/1762878065059_00b9023a-a8af-4ce2-8645-dc5b9b64e74e" },
+        { "id": 3, "title": "Story 3", "url": "https://media-live.oono.ai/uploads/videos/1764675555400_RevolutionizingInvestmentBettingBigonTabbysPotential.mp4_chunk_2.mp4" },
+        { "id": 4, "title": "Story 4", "url": "https://media-live.oono.ai/uploads/assets/videos/1762878065062_7cdc8d35-1e02-4964-9673-d6edbf8b137d" },
+        { "id": 5, "title": "Story 5", "url": "https://media-live.oono.ai/uploads/videos/1764745075001_WhatsAppVideo2025-12-03at10.42.40AM.mp4_chunk_5.mp4" },
+        { "id": 6, "title": "Story 6", "url": "https://media-live.oono.ai/uploads/assets/videos/1762878065075_ca775e30-9823-4dd0-8e83-bee82dfc3690" },
+        { "id": 7, "title": "Story 7", "url": "https://media-live.oono.ai/uploads/videos/1764745053143_WhatsAppVideo2025-12-03at10.42.40AM.mp4_chunk_2.mp4" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Collection Two",
+      "stories": [
+        { "id": 8, "title": "Story 1", "url": "https://media-live.oono.ai/uploads/assets/videos/1763365129965_aaf9ddbd-506c-4fd4-8f97-5890b15bba7c" },
+        { "id": 9, "title": "Story 2", "url": "https://media-live.oono.ai/uploads/videos/1764745002095_WhatsAppVideo2025-12-03at10.43.25AM.mp4_chunk_1.mp4" },
+        { "id": 10, "title": "Story 3", "url": "https://media-live.oono.ai/uploads/videos/1764744850769_WhatsAppVideo2025-12-03at10.45.27AM.mp4_chunk_6.mp4" },
+        { "id": 11, "title": "Story 4", "url": "https://media-live.oono.ai/uploads/assets/videos/1765963096376_fe703aed-cacd-44d8-a5b9-fe5d45c9c084" },
+        { "id": 12, "title": "Story 5", "url": "https://media-live.oono.ai/uploads/assets/videos/1765969709812_c580d898-2ccb-48ee-9dbb-b13ae9b524d8" },
+        { "id": 13, "title": "Story 6", "url": "https://media-live.oono.ai/uploads/assets/videos/1766138807991_3a1dd39d-dac5-4325-9e20-f4e22bbab8f4" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Collection Three",
+      "stories": [
+        { "id": 14, "title": "Story 1", "url": "https://media-live.oono.ai/uploads/assets/videos/1766490292505_7b239144-5cf0-4ae4-87c4-b37a6d2d6a6c" },
+        { "id": 15, "title": "Story 2", "url": "https://media-live.oono.ai/uploads/assets/videos/1765875487552_9c199e2a-d9f5-4307-b5a5-b65308297e47" },
+        { "id": 16, "title": "Story 3", "url": "https://media-live.oono.ai/uploads/assets/videos/1765815248500_200164ac-2cec-4c41-b412-03180bd8bcc2" },
+        { "id": 17, "title": "Story 4", "url": "https://media-live.oono.ai/uploads/assets/videos/1763373153949_da4ff227-90b9-4d00-9eae-13a219649894" },
+        { "id": 18, "title": "Story 5", "url": "https://media-live.oono.ai/uploads/assets/videos/1765815248495_bb562c2a-23d5-471f-953a-83e561a8ea2a" },
+        { "id": 19, "title": "Story 6", "url": "https://media-live.oono.ai/uploads/assets/videos/1763717123364_5cc673b6-18c6-4da3-b02e-88973b3abc79" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Collection Four",
+      "stories": [
+        { "id": 20, "title": "Story 1", "url": "https://media-live.oono.ai/uploads/assets/videos/1763717123359_8ae94de2-735a-4421-ba7e-7c91fd01b063" },
+        { "id": 21, "title": "Story 2", "url": "https://media-live.oono.ai/uploads/assets/videos/1763717123368_fab30fa0-9eec-4a88-b6d7-38c150918fec" },
+        { "id": 22, "title": "Story 3", "url": "https://media-live.oono.ai/uploads/assets/videos/1763717123361_2948513c-4396-45dc-88e3-e1bd8fba7e29" },
+        { "id": 23, "title": "Story 4", "url": "https://media-live.oono.ai/uploads/assets/videos/1765786181745_ec787e44-f41f-4323-98fd-0d32ba016a79" },
+        { "id": 24, "title": "Story 5", "url": "https://media-live.oono.ai/uploads/assets/videos/1763554295920_0b49b516-0997-47d7-9474-52e91c029106" },
+        { "id": 25, "title": "Story 6", "url": "https://media-live.oono.ai/uploads/assets/videos/1763554295928_9d87cd74-adba-4803-994f-11daa5d0513e" }
+      ]
+    }
+  ],
+  "allStories": [
+    { "id": 1, "title": "Story 1", "url": "https://media-live.oono.ai/uploads/videos/1764577809037_SowhatsyourexcusenowPlanningtostartyourownpodcastWithtopofthelineequipmentsstartingfromjust450perhourContactustodayandbookyourslot......dubaipodcast.mp4_chunk_2.mp4", "collectionId": 1, "collectionName": "Collection One", "playerId": "player-1" },
+    { "id": 2, "title": "Story 2", "url": "https://media-live.oono.ai/uploads/assets/videos/1762878065059_00b9023a-a8af-4ce2-8645-dc5b9b64e74e", "collectionId": 1, "collectionName": "Collection One", "playerId": "player-1" },
+    { "id": 3, "title": "Story 3", "url": "https://media-live.oono.ai/uploads/videos/1764675555400_RevolutionizingInvestmentBettingBigonTabbysPotential.mp4_chunk_2.mp4", "collectionId": 1, "collectionName": "Collection One", "playerId": "player-1" },
+    { "id": 4, "title": "Story 4", "url": "https://media-live.oono.ai/uploads/assets/videos/1762878065062_7cdc8d35-1e02-4964-9673-d6edbf8b137d", "collectionId": 1, "collectionName": "Collection One", "playerId": "player-1" },
+    { "id": 5, "title": "Story 5", "url": "https://media-live.oono.ai/uploads/videos/1764745075001_WhatsAppVideo2025-12-03at10.42.40AM.mp4_chunk_5.mp4", "collectionId": 1, "collectionName": "Collection One", "playerId": "player-1" },
+    { "id": 6, "title": "Story 6", "url": "https://media-live.oono.ai/uploads/assets/videos/1762878065075_ca775e30-9823-4dd0-8e83-bee82dfc3690", "collectionId": 1, "collectionName": "Collection One", "playerId": "player-1" },
+    { "id": 7, "title": "Story 7", "url": "https://media-live.oono.ai/uploads/videos/1764745053143_WhatsAppVideo2025-12-03at10.42.40AM.mp4_chunk_2.mp4", "collectionId": 1, "collectionName": "Collection One", "playerId": "player-1" },
+    { "id": 8, "title": "Story 1", "url": "https://media-live.oono.ai/uploads/assets/videos/1763365129965_aaf9ddbd-506c-4fd4-8f97-5890b15bba7c", "collectionId": 2, "collectionName": "Collection Two", "playerId": "player-2" },
+    { "id": 9, "title": "Story 2", "url": "https://media-live.oono.ai/uploads/videos/1764745002095_WhatsAppVideo2025-12-03at10.43.25AM.mp4_chunk_1.mp4", "collectionId": 2, "collectionName": "Collection Two", "playerId": "player-2" },
+    { "id": 10, "title": "Story 3", "url": "https://media-live.oono.ai/uploads/videos/1764744850769_WhatsAppVideo2025-12-03at10.45.27AM.mp4_chunk_6.mp4", "collectionId": 2, "collectionName": "Collection Two", "playerId": "player-2" },
+    { "id": 11, "title": "Story 4", "url": "https://media-live.oono.ai/uploads/assets/videos/1765963096376_fe703aed-cacd-44d8-a5b9-fe5d45c9c084", "collectionId": 2, "collectionName": "Collection Two", "playerId": "player-2" },
+    { "id": 12, "title": "Story 5", "url": "https://media-live.oono.ai/uploads/assets/videos/1765969709812_c580d898-2ccb-48ee-9dbb-b13ae9b524d8", "collectionId": 2, "collectionName": "Collection Two", "playerId": "player-2" },
+    { "id": 13, "title": "Story 6", "url": "https://media-live.oono.ai/uploads/assets/videos/1766138807991_3a1dd39d-dac5-4325-9e20-f4e22bbab8f4", "collectionId": 2, "collectionName": "Collection Two", "playerId": "player-2" },
+    { "id": 14, "title": "Story 1", "url": "https://media-live.oono.ai/uploads/assets/videos/1766490292505_7b239144-5cf0-4ae4-87c4-b37a6d2d6a6c", "collectionId": 3, "collectionName": "Collection Three", "playerId": "player-3" },
+    { "id": 15, "title": "Story 2", "url": "https://media-live.oono.ai/uploads/assets/videos/1765875487552_9c199e2a-d9f5-4307-b5a5-b65308297e47", "collectionId": 3, "collectionName": "Collection Three", "playerId": "player-3" },
+    { "id": 16, "title": "Story 3", "url": "https://media-live.oono.ai/uploads/assets/videos/1765815248500_200164ac-2cec-4c41-b412-03180bd8bcc2", "collectionId": 3, "collectionName": "Collection Three", "playerId": "player-3" },
+    { "id": 17, "title": "Story 4", "url": "https://media-live.oono.ai/uploads/assets/videos/1763373153949_da4ff227-90b9-4d00-9eae-13a219649894", "collectionId": 3, "collectionName": "Collection Three", "playerId": "player-3" },
+    { "id": 18, "title": "Story 5", "url": "https://media-live.oono.ai/uploads/assets/videos/1765815248495_bb562c2a-23d5-471f-953a-83e561a8ea2a", "collectionId": 3, "collectionName": "Collection Three", "playerId": "player-3" },
+    { "id": 19, "title": "Story 6", "url": "https://media-live.oono.ai/uploads/assets/videos/1763717123364_5cc673b6-18c6-4da3-b02e-88973b3abc79", "collectionId": 3, "collectionName": "Collection Three", "playerId": "player-3" },
+    { "id": 20, "title": "Story 1", "url": "https://media-live.oono.ai/uploads/assets/videos/1763717123359_8ae94de2-735a-4421-ba7e-7c91fd01b063", "collectionId": 4, "collectionName": "Collection Four", "playerId": "player-4" },
+    { "id": 21, "title": "Story 2", "url": "https://media-live.oono.ai/uploads/assets/videos/1763717123368_fab30fa0-9eec-4a88-b6d7-38c150918fec", "collectionId": 4, "collectionName": "Collection Four", "playerId": "player-4" },
+    { "id": 22, "title": "Story 3", "url": "https://media-live.oono.ai/uploads/assets/videos/1763717123361_2948513c-4396-45dc-88e3-e1bd8fba7e29", "collectionId": 4, "collectionName": "Collection Four", "playerId": "player-4" },
+    { "id": 23, "title": "Story 4", "url": "https://media-live.oono.ai/uploads/assets/videos/1765786181745_ec787e44-f41f-4323-98fd-0d32ba016a79", "collectionId": 4, "collectionName": "Collection Four", "playerId": "player-4" },
+    { "id": 24, "title": "Story 5", "url": "https://media-live.oono.ai/uploads/assets/videos/1763554295920_0b49b516-0997-47d7-9474-52e91c029106", "collectionId": 4, "collectionName": "Collection Four", "playerId": "player-4" },
+    { "id": 25, "title": "Story 6", "url": "https://media-live.oono.ai/uploads/assets/videos/1763554295928_9d87cd74-adba-4803-994f-11daa5d0513e", "collectionId": 4, "collectionName": "Collection Four", "playerId": "player-4" }
+  ]
+}
+
